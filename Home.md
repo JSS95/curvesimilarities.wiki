@@ -12,5 +12,5 @@ Welcome to the curvesimilarities wiki!
 **v0.3**
 - Parallel computation
 
-**v1**
-- Stable release
+**v1** (stable release)
+- Add typing stub files (.pyi)
