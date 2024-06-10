@@ -6,11 +6,11 @@ Welcome to the curvesimilarities wiki!
 - Add various similarity measures
 
 **v0.2**
-- Free space diagram (as array)
-- Matplotlib patch for free space diagram
+- Parallel computation
 
 **v0.3**
-- Parallel computation
+- Free space diagram (as array)
+- Matplotlib patch for free space diagram
 
 **v1** (stable release)
 - Add typing stub files (.pyi)
