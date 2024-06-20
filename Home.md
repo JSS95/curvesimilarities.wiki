@@ -12,4 +12,5 @@ Welcome to the curvesimilarities wiki!
 - Parallel computation
 
 **v1** (stable release)
+- Continuous Hausdorff distance
 - Add typing stub files (.pyi)
