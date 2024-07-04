@@ -9,8 +9,8 @@ Welcome to the curvesimilarities wiki!
 - Free space diagram
 
 **v0.3**
-- Parallel computation
+- `fd_params()`, `dfd_idxs()`
 
 **v1** (stable release)
-- Continuous Hausdorff distance
+- Parallel computation
 - Add typing stub files (.pyi)
