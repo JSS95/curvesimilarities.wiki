@@ -14,3 +14,6 @@ Welcome to the curvesimilarities wiki!
 **v1** (stable release)
 - Parallel computation
 - Add typing stub files (.pyi)
+
+**Distant future**
+- Rebase code to C
