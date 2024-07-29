@@ -11,9 +11,6 @@ Welcome to the curvesimilarities wiki!
 **v0.3**
 - `fd_params()`, `dfd_idxs()`
 
-**v0.4**
-- Polyline simplifications
-
 **v1** (stable release)
 - Parallel computation
 - Add typing stub files (.pyi)
