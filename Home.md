@@ -12,7 +12,7 @@ Welcome to the curvesimilarities wiki!
 - `fd_params()`, `dfd_idxs()`
 
 **v0.4**
-- Curve clustering
+- Polyline simplifications
 
 **v1** (stable release)
 - Parallel computation
